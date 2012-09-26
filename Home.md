@@ -22,4 +22,4 @@ This project is in collaboration with David Mellis and Dana Gordon and is a re-c
 ## Developer Documentation
 * [Radio: Design Files]()
 * [Radio: Source Code]()
-* [Enclosure - Design Files]()
+* [Enclosure: Design Files]()
