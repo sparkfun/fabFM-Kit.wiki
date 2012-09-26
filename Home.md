@@ -4,9 +4,13 @@ The Fab FM kit allows you to build a complete FM radio with an old-school stylis
 
 The radio is very basic. You will have ON-OFF control, volume, and tuning up and down between FM stations. The code to control the radio is written in Arduino and is easily modifiable (for example if you live in Europe, you will need to [adjust the band setting](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications)).
 
-The enclosure is entirely created using a laser cutter, but you can modify your enclosure as you see fit using the freely available design files. There are many options for [modifications](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications). 
+The enclosure is entirely created using a laser cutter, but Fab FM is designed to be easy to modify in a number of ways, including form, materials, and functionality. You can see some variations on the radio's design [here](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications). 
 
 This project is in collaboration with David Mellis and is a re-creation of his [Fab FM radio project](http://web.media.mit.edu/~mellis/fabfm/).
+
+## Tools Needed
+* [Soldering Iron]()
+* [Solder]()
 
 ## User Documentation
 * [Getting Started](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Getting-Started)
