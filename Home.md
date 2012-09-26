@@ -6,7 +6,7 @@ The radio is very basic. You will have ON-OFF control, volume, and tuning up and
 
 The enclosure is entirely created using a laser cutter, but Fab FM is designed to be easy to modify in a number of ways, including form, materials, and functionality. You can see some variations on the radio's design [here](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications). 
 
-This project is in collaboration with David Mellis and Dana Gordon and is a re-creation of his [Fab FM radio project](http://web.media.mit.edu/~mellis/fabfm/).
+This project is in collaboration with David Mellis and Dana Gordon and is a re-creation of their [Fab FM radio project](http://web.media.mit.edu/~mellis/fabfm/).
 
 ## User Documentation
 * [Getting Started](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Getting-Started)
