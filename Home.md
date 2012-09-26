@@ -9,8 +9,8 @@ The enclosure is entirely created using a laser cutter, but Fab FM is designed t
 This project is in collaboration with David Mellis and Dana Gordon and is a re-creation of his [Fab FM radio project](http://web.media.mit.edu/~mellis/fabfm/).
 
 ## Tools Needed
-* [Soldering Iron]()
-* [Solder]()
+* [Soldering Iron](https://www.sparkfun.com/products/9507)
+* [Solder](https://www.sparkfun.com/products/9163)
 
 ## User Documentation
 * [Getting Started](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Getting-Started)
