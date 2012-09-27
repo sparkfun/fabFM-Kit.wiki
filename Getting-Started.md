@@ -1,8 +1,8 @@
 ## What is in your kit...
 
-The Fab FM contains all the parts needed to get a working radio. This page will give an overview of the entire assembly process, the tools you need, and what to expect. 
+The Fab FM contains all the parts needed to get a working radio. This page will make sure you are prepared with the correct tools and give an overview of what to expect. 
 
-Once you are finished with this page. There are two assembly instructions sets. 
+Once you are finished with this page. There are two assembly instructions sets. Start with Assembly: Radio and then move to Assembly: Enclosure 
 
 Assembly Radio and Assembly Enclosure. 
 
