@@ -1,1 +1,1 @@
-go
+Solder the speaker in place, then snap on the outside veneer panel.
