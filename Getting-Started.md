@@ -13,3 +13,4 @@ Assembly Radio and Assembly Enclosure.
 ## Tools Needed
 * [Soldering Iron](https://www.sparkfun.com/products/9507)
 * [Solder](https://www.sparkfun.com/products/9163)
+* [Cutters](https://www.sparkfun.com/products/8794)
