@@ -8,7 +8,7 @@ Assembly Radio and Assembly Enclosure.
 
 ### Radio
 
-Power is delivered to the radio via barrel jack or USB (see the [Modifications](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications) page for info on how to power over USB). You must use a 9VDC wall wart for best performance. 
+Power is delivered to the radio via barrel jack or USB (see the [Modifications](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications) page for info on how to power over USB). When powering over the barrel jack, you must use a 9VDC wall wart for best performance. 
 
 ### Enclosure
 
