@@ -12,6 +12,8 @@ This project is in collaboration with David Mellis and Dana Gordon and is a re-c
 
 The Fab FM contains all the parts needed to get a working radio. To begin, make sure you have the tools below. Then, start with the Assembly: Radio, then move to the Assembly: Enclosure, and finally read the Functionality section.  
 
+Here is a photo of what the complete kit looks like:
+
 ### Tools Needed
 * [Soldering Iron](https://www.sparkfun.com/products/9507)
 * [Solder](https://www.sparkfun.com/products/9163)
