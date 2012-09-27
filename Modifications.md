@@ -26,6 +26,10 @@ Use an old map, to cover the outside of the enclosure
 
 ### Programming the board in Arduino
 
-The board runs the common STK500 (Arduino) bootloader, which means you can run the Arduino IDE to program your board. To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port. 
+The board runs the common STK500 serial (Arduino) bootloader, which means you can run the Arduino IDE to program your board and modify the existing code. 
+
+The board needs a 3.3V FTDI Basic to program using the serial bootloader.
+
+To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port. 
 
 The default source code can be found here. 
