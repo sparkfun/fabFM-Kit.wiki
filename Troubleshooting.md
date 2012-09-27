@@ -1,1 +1,1 @@
-go
+* **Tuner isn't staying on a station:** Sometimes the encoder (station dial) gets stuck on one of its detents (the spot where there is maximum physical resistance when rotating the knob). This can happen when the knob is pressed too tightly to the front panel, resulting in the encoder not being able to bounce out of its detent.
