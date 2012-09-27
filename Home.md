@@ -10,9 +10,7 @@ This project is in collaboration with David Mellis and Dana Gordon and is a re-c
 
 ## Getting Started
 
-The Fab FM contains all the parts needed to get a working radio. To begin, make sure you have the tools below. Then, start with the Assembly: Radio and then move to the Assembly: Enclosure. 
-
-Assembly Radio and Assembly Enclosure. 
+The Fab FM contains all the parts needed to get a working radio. To begin, make sure you have the tools below. Then, start with the Assembly: Radio, then move to the Assembly: Enclosure, and finally read the Functionality section.  
 
 ## Tools Needed
 * [Soldering Iron](https://www.sparkfun.com/products/9507)
@@ -20,9 +18,9 @@ Assembly Radio and Assembly Enclosure.
 * [Cutters](https://www.sparkfun.com/products/8794)
 
 ## User Documentation
-* [Getting Started](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Getting-Started)
 * [Assembly: Radio](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Assembly:-Radio)
 * [Assembly: Enclosure](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Assembly:-Enclosure)
+* [Functionality](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Functionality)
 * [Modifications](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications)
 * [Troubleshooting](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Troubleshooting)
 
