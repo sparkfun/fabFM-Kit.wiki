@@ -23,3 +23,9 @@ For the best sound (and looks), you can cover the speaker and outside of the rad
 Use an old map, to cover the outside of the enclosure
 
 ![paper_lining](http://fab.cba.mit.edu/classes/MIT/863.09/people/mellis/final/construction570.jpg)
+
+### Programming the board in Arduino
+
+The board runs the common STK500 (Arduino) bootloader. To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port. 
+
+The default source code can be found here. 
