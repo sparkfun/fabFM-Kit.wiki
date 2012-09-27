@@ -10,11 +10,7 @@ This project is in collaboration with David Mellis and Dana Gordon and is a re-c
 
 ## Getting Started
 
-## What is in your kit...
-
-The Fab FM contains all the parts needed to get a working radio. This page will make sure you are prepared with the correct tools and give an overview of what to expect. 
-
-Once you are finished with this page. There are two assembly instructions sets. Start with Assembly: Radio and then move to Assembly: Enclosure 
+The Fab FM contains all the parts needed to get a working radio. To begin, make sure you have the tools below. Then, start with the Assembly: Radio and then move to the Assembly: Enclosure. 
 
 Assembly Radio and Assembly Enclosure. 
 
