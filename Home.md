@@ -28,3 +28,6 @@ The Fab FM contains all the parts needed to get a working radio. To begin, make 
 * [Radio: Design Files]()
 * [Radio: Source Code]()
 * [Enclosure: Design Files]()
+
+## Licensing
+_This design is released under [Creative Commons Attribution Share-Alike 3.0](http://creativecommons.org/licenses/by-sa/3.0/)_
