@@ -14,7 +14,7 @@ The default code should light the LED when a station is in tune.
 
 ### Veneer Options
 
-For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. 
+For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. The material is best mounted before you put on the exterior veneer panels, as shown in the examples below. Some wood glue might help, but you can have the material friction fit between the inside panel and exterior panel.
 
 **Fabric lining**
 
