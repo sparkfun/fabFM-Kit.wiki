@@ -4,7 +4,7 @@
 
 ### Adding an LED
 
-On the board, there is a spot for an LED. The suggested parts are not included in the kit, but can be found here. [LED](https://www.sparkfun.com/products/533) and current limiting [resistor](https://www.sparkfun.com/products/8377).
+On the board, there is a spot for an LED. The suggested parts are not included in the kit, but can be found here. <a href="https://www.sparkfun.com/products/533" target="_blank">LED</a> and current limiting [resistor](https://www.sparkfun.com/products/8377).
 
 First, make sure the LED is installed in the correct direction.
 
