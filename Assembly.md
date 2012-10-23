@@ -19,9 +19,9 @@ Here is what you should have:
 * 1 barrel jack
 * 1 encoder (black shaft)
 * 1 potentiometer (silver shaft)
-* 2 - 15k Ohm
-* 1 - 10k Ohm
-* 2 - 10 Ohm
+* 2 - 15k Ohm (brown-green-orange)
+* 1 - 10k Ohm (brown-black-orange)
+* 1 - 10 Ohm (brown-black-black)
 * 7 - 0.1uF (label 104)
 * 1 - 1nF (label 102)
 * 2 - 10uF
@@ -39,9 +39,12 @@ If anything is missing, please contact techsupport@sparkfun.com.
 
 First thing we can do is start assembling the PCB. Fire up the soldering iron and have your cutters handy.
 
-(show step1.jpg)
+(show top picture of built board)
 
-I like to solder all of the small components first. The board is labeled with component values and the 
+Use the list above and make sure you know which components are which. The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the picture above.
+
+Leave the speaker unsoldered at this point. 
+
 
 At this point you might want to add some veneer options, go here for instructions. Otherwise, keep moving on.
 
