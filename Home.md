@@ -20,8 +20,7 @@ Here is a photo of what the complete kit looks like:
 * [Cutters](https://www.sparkfun.com/products/8794)
 
 ## User Documentation
-* [Assembly: Radio](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Assembly:-Radio)
-* [Assembly: Enclosure](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Assembly:-Enclosure)
+* [Assembly](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Assembly)
 * [Functionality](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Functionality)
 * [Modifications](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications)
 * [Troubleshooting](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Troubleshooting)
