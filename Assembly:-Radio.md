@@ -1,1 +1,0 @@
-Leave speaker off, it will be installed during the enclosure assembly.
