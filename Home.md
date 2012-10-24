@@ -23,9 +23,7 @@ The Fab FM contains all the parts needed to get a working radio. To begin, make 
 * [Troubleshooting](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Troubleshooting)
 
 ## Developer Documentation
-* [Radio: Design Files]()
-* [Radio: Source Code]()
-* [Enclosure: Design Files]()
+* [Design Files](https://github.com/a1ronzo/Fab-FM-Kit)
 
 ## Licensing
 _This design is released under [Creative Commons Attribution Share-Alike 3.0](http://creativecommons.org/licenses/by-sa/3.0/)_
