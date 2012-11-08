@@ -27,3 +27,5 @@ The Fab FM contains all the parts needed to get a working radio. To begin, make 
 
 ## Licensing
 _This design is released under [Creative Commons Attribution Share-Alike 3.0](http://creativecommons.org/licenses/by-sa/3.0/)_
+
+Authors: Aaron Weiss @ SparkFun Electonics, Original Design by David Mellis and Dana Gordon
