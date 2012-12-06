@@ -40,7 +40,7 @@ Next, attach the top three struts. The struts should snap into place. The fittin
 
 ## STEP 5 (optional)
 
-At this point you might want to add some veneer options, go [here for instructions](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications). Otherwise, keep moving on.
+At this point you might want to add some veneer options, go [here for instructions](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications). Otherwise, keep moving on.
 
 ## STEP 6
 
