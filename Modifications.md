@@ -1,6 +1,6 @@
 ### Veneer Options
 
-For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels, as shown in the examples below. Some wood glue might help, but you can have the material friction fit between the inside panel and exterior panel.
+For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels, as shown in the examples below. For best results, you will probably want to use a glue stick or wood glue to hold down the veneer. Otherwise, you can have the material friction fit between the inside panel and exterior panel, but the veneer might not fit as tight as using glue.
 
 **Fabric lining**
 
