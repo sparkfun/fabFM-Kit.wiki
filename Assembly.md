@@ -2,7 +2,7 @@
 
 Here are some shots of a completed kit, just so you can get an idea of what the finished product will look like.
 
-Let's make sure you have all of the parts. Check the BOM here.
+First make sure you have all of the parts. Check the [BOM here](https://github.com/sparkfun/Fab-FM-Kit/wiki/BOM).
 
 (show BOM.jpg next to enclosure.jpg)
 
