@@ -2,9 +2,9 @@
 
 The Fab FM kit allows you to build a complete FM radio with an old-school, stylish enclosure. The kit requires soldering components to a PCB to build the radio and the enclosure is entirely press fit wood, which means no screws or mounting hardware. 
 
-The radio's operation is very simple. You will have ON-OFF control, volume, and tuning up and down between FM stations. The code to control the radio is written in Arduino and is easily modifiable (for example if you live in Europe, you will need to [adjust the band setting](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications)).
+The radio's operation is very simple. You will have ON-OFF control, volume, and tuning up and down between FM stations. The code to control the radio is written in Arduino and is easily modifiable (for example if you live in Europe, you will need to [adjust the band setting](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications)).
 
-The enclosure is created using a laser cutter, but Fab FM is designed to be easy to modify in a number of ways, including form, materials, and functionality. You can see some variations on the radio's design [here](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications). 
+The enclosure is created using a laser cutter, but Fab FM is designed to be easy to modify in a number of ways, including form, materials, and functionality. You can see some variations on the radio's design [here](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications). 
 
 This project is in collaboration with David Mellis and Dana Gordon and is a re-creation of their [Fab FM radio project](http://web.media.mit.edu/~mellis/fabfm/).
 
@@ -18,12 +18,12 @@ The Fab FM contains all the parts needed to get a working radio. To begin, make 
 * [Cutters](https://www.sparkfun.com/products/8794)
 
 ## User Documentation
-* [Assembly](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Assembly)
-* [Modifications](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications)
-* [Troubleshooting](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Troubleshooting)
+* [Assembly](https://github.com/sparkfun/Fab-FM-Kit/wiki/Assembly)
+* [Modifications](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications)
+* [Troubleshooting](https://github.com/sparkfun/Fab-FM-Kit/wiki/Troubleshooting)
 
 ## Developer Documentation
-* [Design Files](https://github.com/a1ronzo/Fab-FM-Kit)
+* [Design Files](https://github.com/sparkfun/Fab-FM-Kit)
 
 ## Licensing
 _This design is released under [Creative Commons Attribution Share-Alike 3.0](http://creativecommons.org/licenses/by-sa/3.0/)_
