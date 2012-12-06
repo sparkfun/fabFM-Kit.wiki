@@ -47,3 +47,7 @@ At this point you might want to add some veneer options, go [here for instructio
 ## STEP 6
 
 The final step is to snap on the outside veneer panels. Remember, the press fittings are supposed to be tight and the enclosure should snap together. Also, repeated dis-assembly is not suggested, since it will loosen the joints. If the joints become too loose, some Elmer's glue or wood glue will sure everything up.
+
+Be sure to read the [Functionality](https://github.com/sparkfun/Fab-FM-Kit/wiki/Functionality) section to get all of the details on how this thing works. 
+
+Congradulations! You should now have your very own custom FM radio!
