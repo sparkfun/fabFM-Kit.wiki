@@ -11,4 +11,4 @@ _Specifications_
 
 ### Enclosure
 
-The enclosure is press fit, so the more you take the enclosure apart, the less friction there will be to hold everything together.
+The enclosure completely modifiable. See the modification section for veneer options. The enclosure can also be painted or drawn on. Also the fittings are is press fit, so the more you take the enclosure apart, the less friction there will be to hold everything together. If the fittings become loose, some Elmer's glue or wood glue should keep everything together. 
