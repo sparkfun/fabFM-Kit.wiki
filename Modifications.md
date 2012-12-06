@@ -33,3 +33,5 @@ First, make sure the LED is installed in the correct direction.
 Then, solder the resistor in place.
 
 The default code should light the LED when a station is in tune. 
+
+### Adjusting the band settings (for outside the USA). 
