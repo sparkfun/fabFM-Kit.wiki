@@ -1,12 +1,13 @@
 ### Radio
 
-_Specifications_
-* Barrel Jack Input: 9V @ 45mA max volume (without LED)
-* ATmega328 runs at 3.3V internal 8MHz. 
-
 Power is delivered to the radio via barrel jack or USB (see the [Modifications](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications) page for info on how to power over USB). When powering over the barrel jack, you must use a 9VDC wall wart for best performance. 
 
 The radio has an on/off dial and a dial to tune the radio. The radio does not display the station, but if you rotate the right most dial to the left, you tune down, to the right, you tune up. You MUST ROTATE THE DIAL AT LEAST 3 CLICKS to move the station. The stations are selected based on RSSI (or the FM signal strength). This means the radio only tunes to stations that get relatively good reception. 
+
+_Specifications_
+* Barrel Jack Input: 9VDC @ 45mA max volume (without LED)
+* ATmega328 runs at 3.3V internal 8MHz. Select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328' to program in Arduino
+
 
 ### Enclosure
 
