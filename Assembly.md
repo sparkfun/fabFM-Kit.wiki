@@ -50,4 +50,4 @@ The final step is to snap on the outside veneer panels. Remember, the press fitt
 
 Be sure to read the [Functionality](https://github.com/sparkfun/Fab-FM-Kit/wiki/Functionality) section to get all of the details on how this thing works. 
 
-Congradulations! You should now have your very own custom FM radio!
+Congratulations! You should now have your very own custom FM radio!
