@@ -1,3 +1,25 @@
+### Veneer Options
+
+For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels, as shown in the examples below. Some wood glue might help, but you can have the material friction fit between the inside panel and exterior panel.
+
+**Fabric lining**
+
+**Paper lining**
+
+Use an old map or any type of paper, to cover the outside of the enclosure.
+
+![paper_lining](http://fab.cba.mit.edu/classes/MIT/863.09/people/mellis/final/construction570.jpg)
+
+### Programming the board in Arduino
+
+The board runs the common STK500 serial (Arduino) bootloader, which means you can run the Arduino IDE to program your board and modify the existing code. 
+
+The board needs a 3.3V FTDI Basic to program using the serial bootloader.
+
+To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port. 
+
+The default source code can be found here. 
+
 ### Hardware Options
 
 **FTDI Basic solder jumper:** If you close the jumper, you can power your radio over USB (FTDI Basic). Otherwise, leave the jumper open to power off of the barrel jack.
@@ -11,25 +33,3 @@ First, make sure the LED is installed in the correct direction.
 Then, solder the resistor in place.
 
 The default code should light the LED when a station is in tune. 
-
-### Veneer Options
-
-For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels, as shown in the examples below. Some wood glue might help, but you can have the material friction fit between the inside panel and exterior panel.
-
-**Fabric lining**
-
-**Paper lining**
-
-Use an old map, to cover the outside of the enclosure
-
-![paper_lining](http://fab.cba.mit.edu/classes/MIT/863.09/people/mellis/final/construction570.jpg)
-
-### Programming the board in Arduino
-
-The board runs the common STK500 serial (Arduino) bootloader, which means you can run the Arduino IDE to program your board and modify the existing code. 
-
-The board needs a 3.3V FTDI Basic to program using the serial bootloader.
-
-To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port. 
-
-The default source code can be found here. 
