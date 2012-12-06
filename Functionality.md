@@ -2,7 +2,9 @@
 
 Power is delivered to the radio via barrel jack or USB (see the [Modifications](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications) page for info on how to power over USB). When powering over the barrel jack, you must use a 9VDC wall wart for best performance. 
 
-The radio has an on/off dial and a dial to tune the radio. The radio does not display the station, but if you rotate the right most dial to the left, you tune down, to the right, you tune up. You MUST ROTATE THE DIAL AT LEAST 3 CLICKS to move the station. The stations are selected based on RSSI (or the FM signal strength). This means the radio only tunes to stations that get relatively good reception. 
+The radio has an on/off dial and a dial to tune the radio. The radio does not display the station, but if you rotate the right most dial to the left, you tune down, to the right, you tune up. You MUST ROTATE THE DIAL AT LEAST 3 CLICKS to move the station. The stations are selected based on RSSI (or the FM signal strength). This means the radio only tunes to stations that get relatively good reception.
+
+You can also install and LED that will light when a station is in tune. The LED and current limiting resistor is not included. See the [modifications](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications) section for more details.  
 
 _Specifications_
 * Barrel Jack Input: 9VDC @ 45mA max volume (without LED)
@@ -11,4 +13,4 @@ _Specifications_
 
 ### Enclosure
 
-The enclosure completely modifiable. See the modification section for veneer options. The enclosure can also be painted or drawn on. Also the fittings are is press fit, so the more you take the enclosure apart, the less friction there will be to hold everything together. If the fittings become loose, some Elmer's glue or wood glue should keep everything together. 
+The enclosure completely modifiable. See the [modification](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications) section for veneer options. The enclosure can also be painted or drawn on. Also the fittings are is press fit, so the more you take the enclosure apart, the less friction there will be to hold everything together. If the fittings become loose, some Elmer's glue or wood glue should keep everything together. 
