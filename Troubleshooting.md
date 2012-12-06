@@ -3,4 +3,4 @@ Also, the longer the antenna wire the better and sometimes adjusting the positio
 
 * **Can't tune to a station:** If you want to see what station number you are on, you can plug in a [3.3V FTDI](https://www.sparkfun.com/products/9873) to the 6-pin headers and view the serial output (at 115,200bps). Try adjusting the station up and down to get to the correct station number. The radio doesn't hit all of the numbers, just the ones with an RSSI to detect some type of audio. 
 
-* **Enclosure doesn't fit:** The enclosure is press fit, which means the joints are supposed to be very tight. Some of the joints need a little coaxing and wiggling to get the correct fit, be patient and don't over force something. 
+* **Enclosure doesn't fit:** The enclosure is press fit, which means the joints are supposed to be very tight. Some of the joints need a little coaxing and wiggling to get the correct fit, be patient and don't over force something. Also, repeated dis-assembly is not suggested since that wears the press fittings. 
