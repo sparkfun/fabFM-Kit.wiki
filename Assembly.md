@@ -14,6 +14,8 @@ First thing we can do is start assembling the PCB. Fire up the soldering iron an
 
 Reference the BOM and make sure you know which components are which. The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the picture above.
 
+The 20 inch wire needs to be cut down for the radio antenna and speaker wire. The longer the wire for the radio antenna the better. Suggested lengths are 12 inches for the antenna and 4 inches each for the + and - of the speaker wire. 
+
 Solder everything onto the PCB *except the speaker*.
 
 (show PCB w/out speaker)
