@@ -12,24 +12,34 @@ First thing we can do is start assembling the PCB. Fire up the soldering iron an
 
 (show top picture of built board)
 
-Use the list above and make sure you know which components are which. The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the picture above.
+Reference the BOM and make sure you know which components are which. The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the picture above.
 
 Solder everything onto the PCB *except the speaker*.
 
 (show PCB w/out speaker)
 
-Once you are finished soldering all of the components, insert the PCB into the the first panel.
+## STEP 2
+
+Once you are finished soldering all of the components, insert the PCB into the the first panel. You will need to bend the housing out to get the PCB to fit over the mounting holes, then push the housing over the pot and encoder.
 
 (show PCB and panel insertion, bend front panel to get the pots in)
+
+## STEP 3
 
 Now drop the speaker wires through the front hole of the enclosure, then solder the speaker in place.
 
 (show speaker soldered into PCB attached to front panel)
 
-Next, attach the top three struts. The struts should snap into place and make sure they are pushed all the way through. Then attach the rear panel. 
+## STEP 4
+
+Next, attach the top three struts. The struts should snap into place. The fittings are supposed to be tight, so it might take some wiggling and patience to get everything in place. Also, make sure the struts are pushed all the way through. Then attach the rear panel. 
 
 (show front panel with struts attached to rear panel)
 
+## STEP 5 (optional)
+
 At this point you might want to add some veneer options, go [here for instructions](https://github.com/a1ronzo/Fab-FM-Kit/wiki/Modifications). Otherwise, keep moving on.
 
-The final step is to snap on the outside veneer panels
+## STEP 6
+
+The final step is to snap on the outside veneer panels. Remember, the press fittings are supposed to be tight and the enclosure should snap together. Also, repeated dis-assembly is not suggested, since it will loosen the joints. If the joints become too loose, some Elmer's glue or wood glue will sure everything up.
