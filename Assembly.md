@@ -2,7 +2,7 @@
 
 Here are some shots of a completed kit, just so you can get an idea of what the finished product will look like.
 
-First make sure you have all of the parts. Check the [BOM here](https://github.com/sparkfun/Fab-FM-Kit/wiki/BOM).
+First make sure you have all of the parts. Check the [BOM here](https://github.com/sparkfun/fabFM-Kit/wiki/BOM).
 
 (show BOM.jpg next to enclosure.jpg)
 
@@ -12,9 +12,9 @@ First thing we can do is start assembling the PCB. Fire up the soldering iron an
 
 (show top picture of built board)
 
-Reference the [BOM](https://github.com/sparkfun/Fab-FM-Kit/wiki/BOM) and make sure you know which components are which. The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the picture above.
+Reference the [BOM](https://github.com/sparkfun/fabFM-Kit/wiki/BOM) and make sure you know which components are which. The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the picture above.
 
-There will be two components that are not populated, these are the DNP-330 and the LED. If you would like to add an LED, refer to the [modification section](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications). 
+There will be two components that are not populated, these are the DNP-330 and the LED. If you would like to add an LED, refer to the [modification section](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). 
 
 The 20 inch wire needs to be cut down for the radio antenna and speaker wire. The longer the wire for the radio antenna the better. Suggested lengths are 12 inches for the antenna and 4 inches each for the + and - of the speaker wire. 
 
@@ -42,12 +42,12 @@ Next, attach the top three struts. The struts should snap into place. The fittin
 
 ## STEP 5 (optional)
 
-At this point you might want to add some veneer options, go [here for instructions](https://github.com/sparkfun/Fab-FM-Kit/wiki/Modifications). Otherwise, keep moving on.
+At this point you might want to add some veneer options, go [here for instructions](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). Otherwise, keep moving on.
 
 ## STEP 6
 
 The final step is to snap on the outside veneer panels. Remember, the press fittings are supposed to be tight and the enclosure should snap together. Also, repeated dis-assembly is not suggested, since it will loosen the joints. If the joints become too loose, some Elmer's glue or wood glue will sure everything up.
 
-Be sure to read the [Functionality](https://github.com/sparkfun/Fab-FM-Kit/wiki/Functionality) section to get all of the details on how this thing works. 
+Be sure to read the [Functionality](https://github.com/sparkfun/fabFM-Kit/wiki/Functionality) section to get all of the details on how this thing works. 
 
 Congratulations! You should now have your very own custom FM radio!
