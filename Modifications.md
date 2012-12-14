@@ -1,8 +1,10 @@
 ### Veneer Options
 
-For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels, as shown in the examples below. For best results, you will probably want to use a glue stick or wood glue to hold down the veneer. Otherwise, you can have the material friction fit between the inside panel and exterior panel, but the veneer might not fit as tight as using glue.
+For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. Cotton fabric, like an old t-shirt works and glues the best. This step needs to be done before affixing the outer veneer panels, as shown in the examples below. Wood glue will hold the structure together (if need be) and hold the fabric pulled clean over. Otherwise, you can have the material friction fit between the inside panel and exterior panel, but the veneer might not fit as tight as using glue.
 
 **Fabric lining**
+
+Use a t-shirt! The one above use a SparkFun t-shirt. Any kind of stretchable fabric works great.
 
 **Paper lining**
 
