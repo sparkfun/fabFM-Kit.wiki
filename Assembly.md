@@ -59,7 +59,7 @@ First, get the front side of the PCB into the front panel. Make sure you are usi
 
 ![enclosure1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/enclosure1_small.jpg)
 
-Now press the top three struts into the front panel, then add the back panel. Be sure to press the struts all the way through. The bottom struts snap in from the underside.  
+Now press the top three struts into the front panel, then add the back panel. Be sure to press the struts all the way through. The fitting is supposed to be tight, to be patient and work the joint to get the wood all the way through. The bottom struts snap in from the underside.  
 
 ## STEP 3
 
@@ -79,19 +79,20 @@ Now solder the two 4 inch pieces of wire to the speaker. Next, drop the speaker 
 
 ## STEP 4 (optional)
 
-You can either leave your radio bare and only snap on the outside panels:
-
-![unfinished](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/unfinished.jpg)
-
-Or you can create a veneer of your choice to customize your radio:
 ![fabfm-sf](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-sf-smalli.jpg)
 ![fabfm-cloth](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-cloth_small.jpg)
 
-At this point you might want to add some veneer options, go [here for instructions](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). Otherwise, keep moving on.
+Now you can create a veneer of your choice to customize your radio.
 
-## STEP 6
+You can use cloth, a newspaper, a t-shirt, or any fabric of your choice. For more instructions veneer options, go [here for instructions](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). Otherwise, keep moving on.
 
-The final step is to snap on the outside veneer panels. Remember, the press fittings are supposed to be tight and the enclosure should snap together. Also, repeated dis-assembly is not suggested, since it will loosen the joints. If the joints become too loose, some Elmer's glue or wood glue will sure everything up.
+## STEP 5
+
+![unfinished](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/unfinished.jpg)
+
+Here is an example without the veneer. 
+
+The final step is to snap on the outside panels. Remember, the press fittings are supposed to be tight and the enclosure should snap together. Also, repeated dis-assembly is not suggested, since it will loosen the joints. If the joints become too loose, some wood glue will sure everything up.
 
 Be sure to read the [Functionality](https://github.com/sparkfun/fabFM-Kit/wiki/Functionality) section to get all of the details on how this thing works. 
 
