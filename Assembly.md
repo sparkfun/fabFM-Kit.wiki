@@ -1,20 +1,48 @@
-(show assembled kit)
-
-Here are some shots of a completed kit, just so you can get an idea of what the finished product will look like.
-
 First make sure you have all of the parts. Check the [BOM here](https://github.com/sparkfun/fabFM-Kit/wiki/BOM).
 
 (show BOM.jpg next to enclosure.jpg)
+
+The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the [finished picture]().
 
 ## STEP 1
 
 First thing we can do is start assembling the PCB. Fire up the soldering iron and have your cutters handy.
 
-(show top picture of built board)
+You are going to want to solder everything EXCEPT the speaker. 
 
-Reference the [BOM](https://github.com/sparkfun/fabFM-Kit/wiki/BOM) and make sure you know which components are which. The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the picture above.
+Lets start with the small non-polarized capacitors. Identify the 0.1uF and 1nF capacitor, they look very similar.
 
-There will be two components that are not populated, these are the DNP-330 and the LED. If you would like to add an LED, refer to the [modification section](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). 
+![caps-unpolarized](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/caps_small.jpg)
+
+Now find the 0.1uF and 1nF labels on the PCB and solder each capacitor into its respective location. 
+
+![PCBcaps](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/PCB-caps_smalli.jpg)
+
+The image above has all of the 0.1uF caps and the 1nF cap soldered.
+ 
+After you have the small caps soldered, move onto the resistors. 
+
+
+Next move on to the polarized capacitors. 
+
+
+The remaining parts can be soldered at this time. Both ICs are polarized and the 3-pin voltage regulator, so make sure you put them in the right direction!
+
+Now solder a header onto the radio module.
+
+![radio_module-header](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/module-header-solder_small.jpg)
+
+Then solder the module to the main PCB. PAY ATTENTION TO THE POLARIZATION! Line the VCC and GND pins up. 
+
+![radio_module-solder](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/module-solder_small.jpg)
+
+Go ahead and solder the encoder and potentiometer. Make sure these are aligned and sitting flush against the PCB. 
+
+Here is what your board should like now. 
+
+![finished-PCB](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB_small.jpg)
+
+There are two components that are not populated, these are the DNP-330 and the LED. If you would like to add an LED, refer to the [modification section](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). 
 
 The 20 inch wire needs to be cut down for the radio antenna and speaker wire. The longer the wire for the radio antenna the better. Suggested lengths are 12 inches for the antenna and 4 inches each for the + and - of the speaker wire. 
 
