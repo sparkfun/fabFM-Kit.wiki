@@ -30,13 +30,13 @@ Be sure to line the negative stripe on the cap, to the negative stripe on the PC
 
 The remaining parts can be soldered at this time. Both ICs are polarized and the 3-pin voltage regulator, so make sure you put them in the right direction!
 
-Now solder a header onto the radio module.
-
 ![radio_module-header](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/module-header-solder_small.jpg)
 
-Then solder the module to the main PCB. PAY ATTENTION TO THE POLARIZATION! Line the VCC and GND pins up. 
+Now solder a header onto the radio module.
 
 ![radio_module-solder](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/module-solder_small.jpg)
+
+Then solder the module to the main PCB. PAY ATTENTION TO THE POLARIZATION! Line the VCC and GND pins up. 
 
 Go ahead and solder the encoder and potentiometer. Make sure these are aligned and sitting flush against the PCB. 
 
