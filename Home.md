@@ -1,3 +1,5 @@
+![fabfm-sf](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-sf-smalli.jpg)
+
 ## Fab FM Radio Kit Introduction
 
 The Fab FM kit allows you to build a complete FM radio with an old-school, stylish enclosure. The kit requires soldering components to a PCB to build the radio and the enclosure is entirely press fit wood, which means no screws, glue, or mounting hardware. 
