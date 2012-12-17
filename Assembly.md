@@ -25,6 +25,9 @@ After you have the small caps soldered, move onto the resistors.
 
 Next move on to the polarized capacitors. 
 
+![negative](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/negative.jpg)
+
+Be sure to line the negative stripe on the cap, to the negative stripe on the PCB.
 
 The remaining parts can be soldered at this time. Both ICs are polarized and the 3-pin voltage regulator, so make sure you put them in the right direction!
 
@@ -72,7 +75,17 @@ Now solder the two 4 inch pieces of wire to the speaker. Next, drop the speaker 
 
 ![speaker2](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/speaker2.jpg)
 
+![finished1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-noclothfront_small.jpg)
+
 ## STEP 4 (optional)
+
+You can either leave your radio bare and only snap on the outside panels:
+
+![unfinished](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/unfinished.jpg)
+
+Or you can create a veneer of your choice to customize your radio:
+![fabfm-sf](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-sf-smalli.jpg)
+![fabfm-cloth](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-cloth_small.jpg)
 
 At this point you might want to add some veneer options, go [here for instructions](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). Otherwise, keep moving on.
 
