@@ -18,7 +18,7 @@ Now find the 0.1uF and 1nF labels on the PCB and solder each capacitor into its 
 
 ![PCBcaps](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/PCB-caps_smalli.jpg)
 
-The image above has all of the 0.1uF caps and the 1nF cap soldered.
+The image above has all of the 0.1uF caps and the 1nF cap soldered. Be sure to clip the exposed leads off of each part after soldering.
  
 After you have the small caps soldered, move onto the resistors. To figure out which resistors are which, use a resistor color code chart. Or refer to the [image of the finished board](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB.jpg). 
 
@@ -54,11 +54,11 @@ Now we can start assembling the PCB into the enclosure.
 
 ![enclosure-PCB](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/enclosure-PCB_small.jpg)
 
-First, get the front side of the PCB into the front panel. Make sure you are using the correct orientation of the panel, the encoder and pot have alignment pegs. Also, you might need to bend the housing out to get the PCB to fit over the mounting holes, then push the housing over the pot and encoder.
+First, get the front side of the PCB into the front panel. Make sure you are using the correct orientation of the panel; the encoder and pot have alignment pegs. Also, you might need to bend the housing out to get the PCB to fit over the mounting holes, then push the housing over the pot and encoder.
 
 ![enclosure1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/enclosure1_small.jpg)
 
-Now press the top three struts into the front panel, then add the back panel. Be sure to press the struts all the way through. The fitting is supposed to be tight, to be patient and work the joint to get the wood all the way through. The bottom struts snap in from the underside.  
+Now press the top three struts into the front panel, then add the back panel. Be sure to press the struts all the way through. The fitting is supposed to be tight, be patient and wiggle the joint to get the wood all the way through. The bottom struts snap in from the underside.  
 
 ## STEP 3
 
@@ -66,11 +66,11 @@ Now we need to add the antenna and speaker. The 20 inch wire needs to be cut dow
 
 ![ant](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/ant.jpg)
 
-Solder the 12 inches of wire to the pin hole on the radio module labeled ANT. 
+Strip a small amount of insulation from the 12 inch piece of wire and solder it to the pin hole on the radio module labeled ANT. 
 
 ![speaker1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/speaker1.jpg)
 
-Now solder the two 4 inch pieces of wire to the speaker. Next, drop the speaker wires through the front hole of the enclosure, then solder the speaker in place.
+Now solder the two 4 inch pieces of wire to the speaker after stripping both ends. Next, drop the speaker wires through the front hole of the enclosure, then solder the speaker in place.
 
 ![speaker2](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/speaker2.jpg)
 
