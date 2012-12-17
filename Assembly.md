@@ -1,12 +1,12 @@
-First make sure you have all of the parts. Check the [BOM here](https://github.com/sparkfun/fabFM-Kit/wiki/BOM).
-
 (show BOM.jpg next to enclosure.jpg)
 
-The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the [finished picture]().
+First make sure you have all of the parts. Check the [BOM here](https://github.com/sparkfun/fabFM-Kit/wiki/BOM).
+
+The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the [finished picture](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB.jpg).
 
 ## STEP 1
 
-First thing we can do is start assembling the PCB. Fire up the soldering iron and have your cutters handy.
+The first thing we can do is start assembling the PCB. Fire up the soldering iron and have your cutters handy.
 
 You are going to want to solder everything EXCEPT the speaker. 
 
@@ -20,14 +20,13 @@ Now find the 0.1uF and 1nF labels on the PCB and solder each capacitor into its 
 
 The image above has all of the 0.1uF caps and the 1nF cap soldered.
  
-After you have the small caps soldered, move onto the resistors. 
-
+After you have the small caps soldered, move onto the resistors. To figure out which resistors are which, use a resistor color code chart. Or refer to the [image of the finished board](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB.jpg). 
 
 Next move on to the polarized capacitors. 
 
 ![negative](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/negative.jpg)
 
-Be sure to line the negative stripe on the cap, to the negative stripe on the PCB.
+Be sure to line the negative stripe on the cap, to the negative stripe on the PCB. The value of the cap is labeled on the PCB and on the cap itself. 
 
 The remaining parts can be soldered at this time. Both ICs are polarized and the 3-pin voltage regulator, so make sure you put them in the right direction!
 
