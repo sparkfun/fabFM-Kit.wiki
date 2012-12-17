@@ -42,33 +42,37 @@ Here is what your board should like now.
 
 ![finished-PCB](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB_small.jpg)
 
-There are two components that are not populated, these are the DNP-330 and the LED. If you would like to add an LED, refer to the [modification section](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). 
+Here is a [larger picture](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB.jpg).
 
-The 20 inch wire needs to be cut down for the radio antenna and speaker wire. The longer the wire for the radio antenna the better. Suggested lengths are 12 inches for the antenna and 4 inches each for the + and - of the speaker wire. 
-
-Solder everything onto the PCB *except the speaker*.
-
-(show PCB w/out speaker)
+You might notice, there are two components that are not populated, these are the DNP-330 and the LED. If you would like to add an LED, refer to the [modification section](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). 
 
 ## STEP 2
 
-Once you are finished soldering all of the components, insert the PCB into the the first panel. You will need to bend the housing out to get the PCB to fit over the mounting holes, then push the housing over the pot and encoder.
+Now we can start assembling the PCB into the enclosure. 
 
-(show PCB and panel insertion, bend front panel to get the pots in)
+![enclosure-PCB](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/enclosure-PCB_small.jpg)
+
+First, get the front side of the PCB into the front panel. Make sure you are using the correct orientation of the panel, the encoder and pot have alignment pegs. Also, you might need to bend the housing out to get the PCB to fit over the mounting holes, then push the housing over the pot and encoder.
+
+![enclosure1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/enclosure1_small.jpg)
+
+Now press the top three struts into the front panel, then add the back panel. Be sure to press the struts all the way through. The bottom struts snap in from the underside.  
 
 ## STEP 3
 
-Now drop the speaker wires through the front hole of the enclosure, then solder the speaker in place.
+Now we need to add the antenna and speaker. The 20 inch wire needs to be cut down for the radio antenna and speaker wire. Suggested lengths are 12 inches for the antenna and 4 inches each for the + and - of the speaker wire. This doesn't need to be exact, although the longer the radio antenna, the better.  
 
-(show speaker soldered into PCB attached to front panel)
+![ant](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/ant.jpg)
 
-## STEP 4
+Solder the 12 inches of wire to the pin hole on the radio module labeled ANT. 
 
-Next, attach the top three struts. The struts should snap into place. The fittings are supposed to be tight, so it might take some wiggling and patience to get everything in place. Also, make sure the struts are pushed all the way through. Then attach the rear panel. 
+![speaker1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/speaker1.jpg)
 
-(show front panel with struts attached to rear panel)
+Now solder the two 4 inch pieces of wire to the speaker. Next, drop the speaker wires through the front hole of the enclosure, then solder the speaker in place.
 
-## STEP 5 (optional)
+![speaker2](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/speaker2.jpg)
+
+## STEP 4 (optional)
 
 At this point you might want to add some veneer options, go [here for instructions](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications). Otherwise, keep moving on.
 
