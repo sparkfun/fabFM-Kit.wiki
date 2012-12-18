@@ -3,7 +3,7 @@
 
 ## Fab FM Radio Kit Introduction
 
-The Fab FM kit allows you to build a complete FM radio with an old-school, stylish enclosure. The kit requires soldering components to a PCB to build the radio and the enclosure is entirely press fit wood, which means no screws, glue, or mounting hardware. 
+The Fab FM kit allows you to build a complete FM radio with an old-school, stylish enclosure. The kit requires soldering components to a PCB to build the radio and the enclosure is entirely press fit wood, which means no screws, glue, or mounting hardware is needed. 
 
 The radio's operation is very simple. You will have ON-OFF control, volume, and tuning up and down between FM stations. The code to control the radio is written in Arduino and is easily modifiable (for example if you live in Europe, you will need to [adjust the band setting](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications)).
 
@@ -13,7 +13,7 @@ This project is in collaboration with David Mellis and Dana Gordon and is a re-c
 
 ## Getting Started
 
-The Fab FM contains all the parts needed to get a working radio. To begin, make sure you have the tools below, then start with the Assembly. There are some modifications that can be done before, during, or after the assembly.
+The Fab FM contains all the parts needed to get a working radio. To begin, make sure you have the tools below, then start with the Assembly. There are some modifications that can be done before, during, or after the assembly. For example, adding fabric or paper veneer to the enclosure. 
 
 ### Tools Needed (not included with the kit)
 * [Soldering Iron](https://www.sparkfun.com/products/9507)
