@@ -28,17 +28,19 @@ Next move on to the polarized capacitors.
 
 Be sure to line the negative stripe on the cap, to the negative stripe on the PCB. The value of the cap is labeled on the PCB and on the cap itself. 
 
-The remaining parts can be soldered at this time. Both ICs are polarized and the 3-pin voltage regulator, so make sure you put them in the right direction!
-
 ![radio_module-header](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/module-header-solder_small.jpg)
 
-Now solder a header onto the radio module.
+Now grab the radio module board and solder the 10-pin header.
 
 ![radio_module-solder](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/module-solder_small.jpg)
 
-Then solder the module to the main PCB. PAY ATTENTION TO THE POLARIZATION! Line the VCC and GND pins up. 
+Then solder the module to the main PCB. PAY ATTENTION TO THE POLARIZATION! Line the VCC and GND pins up.
 
-Go ahead and solder the encoder and potentiometer. Make sure these are aligned and sitting flush against the PCB. 
+![orientation](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/orientation.jpg)
+
+There are a few other parts that are polarized. Go ahead and solder them and refer to the above picture for the orientation. From left to right: Si4703 radio module, ATmega328, LM1117 voltage regulator, and the LM386M amplifier.
+
+Go ahead and solder the barrel jack, encoder, and potentiometer. Make sure the encoder and pot are aligned and sitting flush against the PCB. 
 
 Here is what your board should like now. 
 
