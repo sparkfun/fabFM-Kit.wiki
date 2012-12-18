@@ -17,6 +17,10 @@ The one on the left used a SparkFun t-shirt cut from the template below. Wood gl
 
 The one on the right was done without glue and using non-stretchable cloth cut from the template below. This one did not use glue.
 
+![glue](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/veneer_glue_small.jpg)
+
+Wood glue works the best. Be very conservative with the amount of glue, you don't need much to hold the fabric to the wood. And just a drop on each strut works just fine seal everything up. 
+
 **Paper lining**
 
 Use an old map or any type of paper, to cover the outside of the enclosure.
