@@ -1,21 +1,20 @@
-### Veneer Options
+### Fabric Options
 
-For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels. Wood glue will hold the structure together (if need be) and hold the fabric pulled clean over. Otherwise, you can have the material friction fit between the inside panel and exterior panel, but the veneer might not fit as tight as using glue.
+For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels. Wood glue will hold the structure together (if need be) and hold the fabric pulled clean over. Otherwise, you can have the material friction fit between the inside panel and exterior panel, but it might not fit as tight as using glue.
 
-![fabfm-sf](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-sf-smalli.jpg)
 
-This one uses glue. 
-
-![fabfm-cloth](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-cloth_small.jpg)
-
-This one did not use glue.
 
 Here is a template for cutting fabric:
-* [Veneer Template](https://github.com/sparkfun/fabFM-Kit/tree/master/enclosure)
+* [Fabric Template](https://github.com/sparkfun/fabFM-Kit/tree/master/enclosure)
 
 **Fabric lining**
 
-Use a t-shirt! The red and green one above use a SparkFun t-shirt. Any kind of stretchable fabric works the best.
+![fabfm-sf](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-sf-smalli.jpg)
+![fabfm-cloth](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-cloth_small.jpg)
+
+The one on the left used a SparkFun t-shirt cut from the template below. Wood glue was used to hold the fabric to the wood, and since I had the glue out, I went ahead and glued all of the joints. 
+
+The one on the right was done without glue and using non-stretchable cloth cut from the template below. This one did not use glue.
 
 **Paper lining**
 
