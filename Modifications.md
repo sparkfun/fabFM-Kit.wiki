@@ -4,8 +4,9 @@ For the best sound (and looks), you can cover the speaker and outside of the rad
 
 ![template](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabric_template_small.jpg)
 
-Here is a template for cutting fabric:
-* [Fabric Template](https://github.com/sparkfun/fabFM-Kit/tree/master/enclosure)
+Here are the template files (svg and pdf) for cutting fabric:
+* [Large JPG](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabric_template.jpg)
+* [Fabric Template Files](https://github.com/sparkfun/fabFM-Kit/tree/master/enclosure)
 
 **Fabric lining**
 
