@@ -72,7 +72,7 @@ Strip a small amount of insulation from the 12 inch piece of wire and solder it 
 
 ![speaker1](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/speaker1.jpg)
 
-Now solder the two 4 inch pieces of wire to the speaker after stripping both ends. Next, drop the speaker wires through the front hole of the enclosure, then solder the speaker in place.
+Now solder the two 4 inch pieces of wire to the speaker after stripping both ends. Next, drop the speaker wires through the front hole, flip the enclosure over, then solder the speaker in place.
 
 ![speaker2](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/speaker2.jpg)
 
