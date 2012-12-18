@@ -2,7 +2,7 @@
 
 For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels. Wood glue will hold the structure together (if need be) and hold the fabric pulled clean over. Otherwise, you can have the material friction fit between the inside panel and exterior panel, but it might not fit as tight as using glue.
 
-
+![template](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabric_template_small.jpg)
 
 Here is a template for cutting fabric:
 * [Fabric Template](https://github.com/sparkfun/fabFM-Kit/tree/master/enclosure)
