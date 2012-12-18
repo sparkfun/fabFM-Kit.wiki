@@ -19,7 +19,7 @@ The one on the right was done without glue and using non-stretchable cloth cut f
 
 ![glue](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/veneer_glue_small.jpg)
 
-Wood glue works the best. Be very conservative with the amount of glue, you don't need much to hold the fabric to the wood. And just a drop on each strut works just fine seal everything up. 
+Wood glue works the best. Be very conservative with the amount of glue, you don't need much to hold the fabric to the wood. And just a drop of glue on each strut works just fine to seal everything up. Also, notice how the fabric is stretched around each strut. The template dimensions are not exact, so the best way to cut the holes is to stretch the fabric over the strut, then get a razor knife and cut the fabric. This way the everything looks nice and tight. 
 
 **Paper lining**
 
