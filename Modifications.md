@@ -35,7 +35,9 @@ The board needs a 3.3V FTDI Basic to program using the serial bootloader.
 
 To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port. 
 
-The default source code can be found here. 
+DO NOT use the 'Burn Bootloader' command in Arduino, since this board is using different fuse bits. 
+
+The default source code can be found [here](https://github.com/sparkfun/fabFM-Kit/tree/master/firmware). 
 
 ### Hardware Options
 
