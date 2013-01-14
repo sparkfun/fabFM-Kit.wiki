@@ -39,7 +39,7 @@ To program in Arduino, be sure you are using at least Arduino 1.0, select 'Ardui
 
 The default source code can be found [here](https://github.com/sparkfun/fabFM-Kit/tree/master/firmware).
 
-This board does not use an external oscillator and thus *could* have larger serial bit rate errors. Although, we test all of our boards and we haven't had any problems thus far, there is a chance a batch of ATmega328s might be off enough to warrant an error during bootloading. If you see such behavior, please contact techsupport@sparkfun.com 
+This board does not use an external oscillator to keep the BOM count down and thus *could* have large serial bit rate errors. Although, we test all of our boards and we haven't had any problems thus far, there is a chance a batch of ATmega328s might be off enough to warrant an error during bootloading, but this condition should have a very low probability of occurrence. If you see such behavior, please contact techsupport@sparkfun.com 
 
 ### Hardware Options
 
