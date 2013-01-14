@@ -29,15 +29,17 @@ Use an old map or any type of paper, to cover the outside of the enclosure.
 
 ### Programming the board in Arduino
 
+ATTENTION: DO NOT use the 'Burn Bootloader' command in Arduino, since this board is using different fuse bits.
+
 The board runs the common STK500 serial (Arduino) bootloader, which means you can run the Arduino IDE to program your board and modify the existing code. 
 
 The board needs a 3.3V FTDI Basic to program using the serial bootloader.
 
-To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port. 
+To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port.  
 
-DO NOT use the 'Burn Bootloader' command in Arduino, since this board is using different fuse bits. 
+The default source code can be found [here](https://github.com/sparkfun/fabFM-Kit/tree/master/firmware).
 
-The default source code can be found [here](https://github.com/sparkfun/fabFM-Kit/tree/master/firmware). 
+This board does not use an external oscillator and thus *could* have larger serial bit rate errors. Although, we test all of our boards and we haven't had any problems thus far, there is a chance a batch of ATmega328s might be off enough to warrant an error during bootloading. If you see such behavior, please contact techsupport@sparkfun.com 
 
 ### Hardware Options
 
@@ -54,3 +56,5 @@ Then, solder the resistor in place.
 The default code should light the LED when a station is in tune. 
 
 ### Adjusting the band settings (for outside the USA). 
+
+To adjust your radio for European frequencies, you will need to look in the Si4703_Breakout.cpp file found in the Si4703 library file. The Si4703 library files can be found [here](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/BreakoutBoards/Si4703_Breakout-Arduino_1_compatible.zip).
