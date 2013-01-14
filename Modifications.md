@@ -41,11 +41,11 @@ The default source code can be found [here](https://github.com/sparkfun/fabFM-Ki
 
 This board does not use an external oscillator to keep the BOM count down and thus *could* have large serial bit rate errors. Although, we test all of our boards and we haven't had any problems thus far, there is a chance a batch of ATmega328s might be off enough to warrant an error during bootloading, but this condition should have a very low probability of occurrence. If you see such behavior, please contact techsupport@sparkfun.com 
 
-### Hardware Options
+### Hardware Modifications
 
-**FTDI Basic solder jumper:** If you close the jumper, you can power your radio over USB (FTDI Basic). Otherwise, leave the jumper open to power off of the barrel jack.
+**FTDI Basic solder jumper** If you close the jumper, you can power your radio over USB (FTDI Basic). Otherwise, leave the jumper open to power off of the barrel jack. This options should only be used to make development on the board easier, since you only need one power source. For normal operating conditions, you should use an external power supply at 9V.
 
-### Adding an LED
+**Adding an LED**
 
 On the board, there is a spot for an LED. The suggested parts are not included in the kit, but can be found here. <a href="https://www.sparkfun.com/products/533" target="_blank">LED</a> and current limiting [resistor](https://www.sparkfun.com/products/8377).
 
@@ -61,6 +61,7 @@ To adjust your radio for European frequencies, you will need to look in the Si47
 
 The functions:
 `void Si4703_Breakout::setChannel(int channel)`
+
 `int Si4703_Breakout::getChannel()`
 
 Need to have have a few lines uncommented. See the code for more details.
