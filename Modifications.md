@@ -60,6 +60,7 @@ The default code should light the LED when a station is in tune.
 To adjust your radio for European frequencies, you will need to look in the Si4703_Breakout.cpp file found in the Si4703 library file. The Si4703 library files can be found [here](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/BreakoutBoards/Si4703_Breakout-Arduino_1_compatible.zip).
 
 The functions:
+
 `void Si4703_Breakout::setChannel(int channel)`
 
 `int Si4703_Breakout::getChannel()`
