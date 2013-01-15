@@ -95,6 +95,6 @@ Here is an example without the veneer.
 
 The final step is to snap on the outside panels and knobs. Remember, the press fittings are supposed to be tight and the enclosure should snap together. Also, repeated dis-assembly is not suggested, since it will loosen the joints. If the joints become too loose, some wood glue will sure everything up.
 
-Be sure to read the [Functionality](https://github.com/sparkfun/fabFM-Kit/wiki/Functionality) section to get all of the details on how this thing works. 
+Now, all you need to do is power the radio and you should be able to tune to FM stations! No programming required. Be sure to read the [Functionality](https://github.com/sparkfun/fabFM-Kit/wiki/Functionality) section to get all of the details on how this thing works. 
 
 Congratulations! You should now have your very own custom FM radio!
