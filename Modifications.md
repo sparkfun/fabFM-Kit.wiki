@@ -29,11 +29,11 @@ Use an old map or any type of paper, to cover the outside of the enclosure.
 
 ### Programming the board in Arduino
 
-ATTENTION: DO NOT use the 'Burn Bootloader' command in Arduino, since this board is using different fuse bits.
-
 The board runs the common STK500 serial (Arduino) bootloader, which means you can run the Arduino IDE to program your board and modify the existing code. 
 
-The board needs a 3.3V FTDI Basic to program using the serial bootloader.
+ATTENTION: DO NOT use the 'Burn Bootloader' command in Arduino, since this board is using different fuse bits.
+
+The board needs a [3.3V FTDI Basic](https://www.sparkfun.com/products/9873) to program using the serial bootloader.
 
 To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port.  
 
