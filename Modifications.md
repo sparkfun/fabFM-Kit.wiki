@@ -39,8 +39,6 @@ First thing you will need to do is install the [Si4703 library](http://dlnmh9ip6
 
 To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port.  
 
-This board does not use an external oscillator, since we wanted to keep the BOM count down and thus *could* have large serial bit rate errors. We test all of the bootloaders on our boards, so we should be able to catch any mis-calibrated ICs, but there is a chance the error margin could be small enough to pass our test and fail with the user. However, this condition should have a very low probability of occurrence. If you have any trouble loading your code, please contact techsupport@sparkfun.com 
-
 ### Hardware Modifications
 
 **FTDI Basic solder jumper** If you close the jumper, you can power your radio over USB (FTDI Basic). Otherwise, leave the jumper open to power off of the barrel jack. This options should only be used to make development on the board easier, since you only need one power source. For normal operating conditions, you should use an external power supply at 9V.
