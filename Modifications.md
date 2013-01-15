@@ -35,11 +35,11 @@ ATTENTION: DO NOT use the 'Burn Bootloader' command in Arduino, since this board
 
 The board needs a [3.3V FTDI Basic](https://www.sparkfun.com/products/9873) to program using the serial bootloader.
 
+First thing you will need to do is install the [Si4703 library](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/BreakoutBoards/Si4703_Breakout-Arduino_1_compatible.zip). Here is a [tutorial on how to install the library](http://learn.sparkfun.com/tutorials/installing-an-arduino-library). The default fabfm source code can be found [here](https://github.com/sparkfun/fabFM-Kit/tree/master/firmware). After you have installed the Si4703 library, drop the fabfm.ino file into your main Arduino directory. 
+
 To program in Arduino, be sure you are using at least Arduino 1.0, select 'Arduino Pro or Pro Mini (3.3V, 8MHz) w/ ATmega328', and then select your COM port.  
 
-The default source code can be found [here](https://github.com/sparkfun/fabFM-Kit/tree/master/firmware).
-
-This board does not use an external oscillator, since we wanted to keep the BOM count down and thus *could* have large serial bit rate errors. We test all of the bootloaders on our boards, so we should be able to catch any mis-calibrated ICs and we haven't had any problems thus far, but there is a chance the error margin could be small enough to pass our test and fail with the user. However, this condition should have a very low probability of occurrence. If you have any trouble loading your code, please contact techsupport@sparkfun.com 
+This board does not use an external oscillator, since we wanted to keep the BOM count down and thus *could* have large serial bit rate errors. We test all of the bootloaders on our boards, so we should be able to catch any mis-calibrated ICs, but there is a chance the error margin could be small enough to pass our test and fail with the user. However, this condition should have a very low probability of occurrence. If you have any trouble loading your code, please contact techsupport@sparkfun.com 
 
 ### Hardware Modifications
 
