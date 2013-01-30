@@ -1,5 +1,11 @@
 The BOM or bill of materials is a list of all of the parts you should have.
 
+![pcb](https://dlnmh9ip6v2uc.cloudfront.net/images/products/1/1/0/4/3/11043-01_medium.jpg)
+![enclosure](https://dlnmh9ip6v2uc.cloudfront.net/images/products/1/1/0/4/3/11043-04_medium.jpg)
+![parts1](https://dlnmh9ip6v2uc.cloudfront.net/images/products/1/1/0/4/3/11043-07_medium.jpg)
+![parts2](https://dlnmh9ip6v2uc.cloudfront.net/images/products/1/1/0/4/3/11043-06_medium.jpg)
+![wall_wart](https://dlnmh9ip6v2uc.cloudfront.net/images/products/1/1/0/4/3/11043-05_tiny.jpg)
+
 * 1 speaker
 * 1 Si470x Breakout (red board)
 * 1 ATmega328 (28-pin IC)
