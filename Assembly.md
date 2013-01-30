@@ -82,7 +82,7 @@ Now solder the two 4 inch pieces of wire to the speaker after stripping both end
 
 ## STEP 4 (optional)
 
-For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels.
+For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels. If you don't want fabric on your radio, skip this step and move on to step 5. 
 
 **Fabric lining**
 
@@ -93,11 +93,11 @@ The one on the left used a SparkFun t-shirt cut from the template below, along w
 
 ![glue](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/veneer_glue_small.jpg)
 
-Wood glue works the best. Be very conservative with the amount of glue, you don't need much to hold the fabric to the wood. And just a drop of glue on each strut works just fine to seal everything up. Also, notice how the fabric is stretched around each strut. The template dimensions are not exact, so the best way to cut the holes is to stretch the fabric over the strut, then get a razor knife and cut the fabric. This way the everything looks nice and tight. 
+Stretchable fabric and wood glue works the best. Be very conservative with the amount of glue, you don't need much to hold the fabric to the wood. And just a drop of glue on each strut works just fine to seal everything up. Also, notice how the fabric is stretched around each strut. The template dimensions are not exact, so the best way to cut the holes is to stretch the fabric over the strut, then get a razor knife and cut the fabric to allow the strut to punch through. This way, everything looks nice and tight. 
 
 **Paper lining**
 
-Use an old map or any type of paper, to cover the outside of the enclosure.
+You can also use an old map or any type of paper, to cover the outside of the enclosure.
 
 ![paper_lining](http://fab.cba.mit.edu/classes/MIT/863.09/people/mellis/final/construction570.jpg)
 
@@ -113,7 +113,7 @@ Here are the template files (jpg, svg, and pdf) for cutting fabric:
 
 ![unfinished](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/unfinished.jpg)
 
-Here is an example without the veneer. 
+Here is an example without a fabric covering. 
 
 The final step is to snap on the outside panels and knobs. Remember, the press fittings are supposed to be tight and the enclosure should snap together. Also, repeated dis-assembly is not suggested, since it will loosen the joints. If the joints become too loose, some wood glue will sure everything up.
 
