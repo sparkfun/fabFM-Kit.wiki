@@ -7,7 +7,6 @@ The BOM or bill of materials is a list of all of the parts you should have.
 ![wall_wart](https://dlnmh9ip6v2uc.cloudfront.net/images/products/1/1/0/4/3/11043-05_tiny.jpg)
 
 * 1 speaker
-* 1 Si470x Breakout (small red board)
 * 1 ATmega328 (28-pin IC)
 * 1 LM386N (6-pin IC)
 * 1 LM1117 (3-pin IC)
@@ -24,7 +23,8 @@ The BOM or bill of materials is a list of all of the parts you should have.
 * 1 - 100uF
 * 1 - 220uF
 * 10-pin right angle header
-* 1 FabFM PCB
+* 1 Si470x Breakout (small red board)
+* 1 FabFM PCB (big red board)
 * 20 inches of stranded wire
 * 1 9V wall wart
 * 1 wooden enclosure
