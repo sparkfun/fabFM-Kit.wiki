@@ -13,12 +13,13 @@ This project is in collaboration with David Mellis and Dana Gordon and is a re-c
 
 ## Getting Started
 
-The Fab FM contains all the parts needed to get a working radio. To begin, make sure you have the tools below, then start with the Assembly. There are some modifications that can be done before, during, or after the assembly. For example, adding fabric or paper veneer to the enclosure. 
+The Fab FM contains all the parts needed to get a working radio. To begin, make sure you have the tools below, then start with the Assembly. There are some modifications that can be done before, during, or after the assembly. For example, adding fabric or paper (not included) to the enclosure. Be sure to follow the assembly in order.
 
 ### Tools Needed (not included with the kit)
 * [Soldering Iron](https://www.sparkfun.com/products/9507)
 * [Solder](https://www.sparkfun.com/products/9163)
 * [Cutters](https://www.sparkfun.com/products/8794)
+* (optional) wood glue
 
 ## User Documentation
 * [Assembly](https://github.com/sparkfun/fabFM-Kit/wiki/Assembly)
