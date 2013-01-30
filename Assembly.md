@@ -1,10 +1,10 @@
-First make sure you have all of the parts. Review the BOM (bill of materials) [here](https://github.com/sparkfun/fabFM-Kit/wiki/BOM).
+First, make sure you have all of the parts. Review the BOM (bill of materials) [here](https://github.com/sparkfun/fabFM-Kit/wiki/BOM).
 
 The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the finished board image ([high resolution](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB.jpg)).
 
 ![finished_small](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB_small.jpg)
 
-_Notice the special edition 2-D hologram/silk mistake on the PCB, if you receive one of these boards, feel special, because we will be fixing it soon._
+_Notice the special edition 2-D hologram/silk mistake on the PCB. If you receive one of these boards, feel special, because we will be fixing it soon._
 
 ## STEP 1
 
