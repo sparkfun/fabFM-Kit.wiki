@@ -1,32 +1,3 @@
-### Fabric Options
-
-For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels. Wood glue will hold the structure together (if need be) and hold the fabric pulled clean over. Otherwise, you can have the material friction fit between the inside panel and exterior panel, but it might not fit as tight as using glue.
-
-![template](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabric_template_small.jpg)
-
-Here are the template files (jpg, svg, and pdf) for cutting fabric:
-* [Large JPG](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabric_template.jpg)
-* [Fabric Template Files](https://github.com/sparkfun/fabFM-Kit/tree/master/enclosure)
-
-**Fabric lining**
-
-![fabfm-sf](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-sf-smalli.jpg)
-![fabfm-cloth](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/fabfm-cloth_small.jpg)
-
-The one on the left used a SparkFun t-shirt cut from the template below. Wood glue was used to hold the fabric to the wood, and since I had the glue out, I went ahead and glued all of the joints. 
-
-The one on the right was done without glue and using non-stretchable cloth cut from the template below. This one did not use glue.
-
-![glue](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/veneer_glue_small.jpg)
-
-Wood glue works the best. Be very conservative with the amount of glue, you don't need much to hold the fabric to the wood. And just a drop of glue on each strut works just fine to seal everything up. Also, notice how the fabric is stretched around each strut. The template dimensions are not exact, so the best way to cut the holes is to stretch the fabric over the strut, then get a razor knife and cut the fabric. This way the everything looks nice and tight. 
-
-**Paper lining**
-
-Use an old map or any type of paper, to cover the outside of the enclosure.
-
-![paper_lining](http://fab.cba.mit.edu/classes/MIT/863.09/people/mellis/final/construction570.jpg)
-
 ### Programming the board in Arduino
 
 The board runs the common STK500 serial (Arduino) bootloader, which means you can run the Arduino IDE to program your board and modify the existing code. 
