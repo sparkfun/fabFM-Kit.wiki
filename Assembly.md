@@ -1,6 +1,6 @@
 First, make sure you have all of the parts. Review the BOM (bill of materials) [here](https://github.com/sparkfun/fabFM-Kit/wiki/BOM).
 
-The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the finished board image ([high resolution](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB.jpg)).
+The PCB (printed circuit board/big red board) has component value labels and polarity indicators. BE CAREFUL OF POLARITY!! If you are unsure of the orientation of the component, refer to the finished board image ([high resolution](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB.jpg)).
 
 ![finished_small](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB_small.jpg)
 
