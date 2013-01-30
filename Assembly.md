@@ -115,8 +115,8 @@ Here are the template files (jpg, svg, and pdf) for cutting fabric:
 
 Here is an example without a fabric covering. 
 
-The final step is to snap on the outside panels and knobs. Remember, the press fittings are supposed to be tight and the enclosure should snap together. Also, repeated dis-assembly is not suggested, since it will loosen the joints. If the joints become too loose, some wood glue will sure everything up.
+The final step is to snap on the outside panels and knobs. Remember, the press fittings are supposed to be tight and the enclosure should snap together. If the joints are a little tight, take your time and wiggle the fittings together. The wood is very forgiving. Also, repeated dis-assembly of the wooden enclosure is not suggested, since it will loosen the joints. However, if the joints become too loose, some wood glue will sure everything up.
 
-Now, all you need to do is power the radio and you should be able to tune to FM stations! No programming required. Be sure to read the [Functionality](https://github.com/sparkfun/fabFM-Kit/wiki/Functionality) section to get all of the details on how this thing works. 
+Now, all you need to do is power the radio and you should be able to tune to FM stations! No programming required (if you are in the US). Be sure to read the [Functionality](https://github.com/sparkfun/fabFM-Kit/wiki/Functionality) section to get all of the details on how this thing works. 
 
 Congratulations! You should now have your very own custom FM radio!
