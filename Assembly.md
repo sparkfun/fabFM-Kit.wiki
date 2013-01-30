@@ -4,6 +4,8 @@ The PCB has component value labels and polarity indicators. BE CAREFUL OF POLARI
 
 ![finished_small](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB_small.jpg)
 
+_Notice the special edition 2-D hologram/silk mistake on the PCB, if you receive one of these boards, feel special, because we will be fixing it soon._
+
 ## STEP 1
 
 The first thing we can do is start assembling the PCB. Fire up the soldering iron and have your cutters handy.
