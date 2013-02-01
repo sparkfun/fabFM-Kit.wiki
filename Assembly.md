@@ -4,7 +4,7 @@ The PCB (printed circuit board/big red board) has component value labels and pol
 
 ![finished_small](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB_small.jpg)
 
-_Notice the special edition 2-D hologram/silk mistake on the PCB. If you receive one of these boards, feel special, because we will be fixing it soon._
+_*Notice the limited edition 2-D hologram/silk mistake on the PCB. If you receive one of these boards, feel special, because we will be fixing it soon._
 
 ## STEP 1
 
