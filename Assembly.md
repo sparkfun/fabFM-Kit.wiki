@@ -12,7 +12,7 @@ The first thing we can do is start assembling the PCB. Fire up the soldering iro
 
 You are going to want to solder everything EXCEPT the speaker. 
 
-Lets start with the small non-polarized capacitors. Identify the 0.1uF and 1nF capacitor, they look very similar.
+Let's start with the small non-polarized capacitors. Identify the 0.1uF and 1nF capacitor, they look very similar.
 
 ![caps-unpolarized](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/caps_small.jpg)
 
