@@ -103,7 +103,7 @@ Unpack the 9V wall adapter and turn on the radio to make sure everything works. 
 
 ## STEP 4 (optional) - Adding Fabric
 
-Hey, we know you *really* want to get this thing together and see it work but if you skip the fabric step there is no way to put the fabric on at a later time. Once you put on the face panels, this thing does not come apart easily. There is a very good possibility *will not* be able to disassemble the unit without damaging it. If you really want to test your kit out, feel free to plug in your radio now and play a bit and then get back to putting the fabric on.
+Hey, we know you *really* want to get this thing together and see it work but if you skip the fabric step there is no way to put the fabric on at a later time. Once you put on the face panels, this thing does not come apart easily. There is a very good possibility you *will not* be able to disassemble the unit without damaging it. If you really want to test your kit out, feel free to plug in your radio now and play a bit and then get back to putting the fabric on.
 
 For the best sound (and looks), you can cover the speaker and outside of the radio with a material of your choice. This step needs to be done before affixing the outer veneer panels. If you don't want fabric on your radio, skip this step and move on to step 5. 
 
