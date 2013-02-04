@@ -20,6 +20,7 @@ The Fab FM contains all the parts needed to get a working radio. To begin, make 
 * [Solder](https://www.sparkfun.com/products/9163)
 * [Cutters](https://www.sparkfun.com/products/8794)
 * [Wire Strippers](https://www.sparkfun.com/products/8696)
+* (optional) ruler
 * (optional) wood glue
 
 ## User Documentation
