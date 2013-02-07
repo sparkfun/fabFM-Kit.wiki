@@ -23,15 +23,15 @@ Now we can start assembling the PCB. Fire up the soldering iron and have your cu
 
 You are going to want to solder everything EXCEPT the speaker. 
 
-Let's start with the small non-polarized capacitors. Find the single 1nF cap and separate it from the other 0.1uF capacitors, they look very similar (see image below). 
+Let's start with the small non-polarized capacitors. Find the single 1nF cap and separate it from the other 0.1&mu;F capacitors, they look very similar (see image below). 
 
 [![caps-unpolarized](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/capsi_small.jpg)](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/capsi.jpg)
 
-Install and solder the 1nF cap first, then solder all the other 0.1uF caps. Refer to the value labels on the PCB.
+Install and solder the 1nF cap first, then solder all the other 0.1&mu;F caps. Refer to the value labels on the PCB.
 
 [![PCBcaps](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/PCB-caps_smalli.jpg)](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/PCB-caps.jpg)
 
-The image above has all of the 0.1uF caps and the 1nF cap soldered. 
+The image above has all of the 0.1&mu;F caps and the 1nF cap soldered. 
 
 [![clipping](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/clipping_small.jpg)](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/clipping.jpg)
 
