@@ -39,9 +39,11 @@ Be sure to clip the exposed leads off of each part after soldering.
  
 After you have the small caps soldered, move onto the resistors. To figure out which resistors are which, use a [resistor color code chart](http://www.dannyg.com/examples/res2/resistor.htm). Or refer to the [image of the finished board](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/finished-PCB.jpg). 
 
-Next move on to the polarized capacitors. 
+Next move on to the polarized capacitors.
 
 [![negative](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/negative.jpg)](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/negative_large.jpg)
+
+You can match each polarized capacitor with it's place on the board by referring to the component value label on the red board and looking at the value label on the part itself. 
 
 Be sure to line the negative stripe on the cap, to the negative stripe on the PCB. The value of the cap is labeled on the PCB and on the cap itself. 
 
