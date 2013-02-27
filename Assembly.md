@@ -43,9 +43,9 @@ Next move on to the polarized capacitors.
 
 [![negative](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/negative.jpg)](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/negative_large.jpg)
 
-You can match each polarized capacitor with it's place on the board by referring to the component value label on the red board and looking at the value label on the part itself. 
+You can match each polarized capacitor with its place on the board by referring to the component value label on the red board and looking at the value label on the part itself. For example, the above image shows the 10uF cap correctly oriented and soldered.
 
-Be sure to line the negative stripe on the cap, to the negative stripe on the PCB. The value of the cap is labeled on the PCB and on the cap itself. 
+Also, be sure to __line up the negative stripe on the cap, to the negative stripe on the PCB__(see image above).
 
 [![radio_module-header](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/module-header-solder_small.jpg)](https://dlnmh9ip6v2uc.cloudfront.net/tutorialimages/fabfm/module-header-solder.jpg)
 
