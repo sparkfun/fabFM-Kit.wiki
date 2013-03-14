@@ -28,6 +28,7 @@ The Fab FM contains all the parts needed to get a working radio. To begin, make 
 * [Functionality](https://github.com/sparkfun/fabFM-Kit/wiki/Functionality)
 * [Modifications](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications)
 * [Troubleshooting](https://github.com/sparkfun/fabFM-Kit/wiki/Troubleshooting)
+* [Revision Map](https://github.com/sparkfun/fabFM-Kit/wiki/RevisionMap)
 
 ## Developer Documentation
 * [Design Files](https://github.com/sparkfun/fabFM-Kit)
