@@ -6,7 +6,7 @@ After you know your hardware version number, you can click on the links in the _
 
 The current combination of firmware, hardware, and enclosure versions being shipped are indicated by a star (*) in the left most column. There very well could be new firmware from what is on your board. You can upload new firmware by following this [guide](https://github.com/sparkfun/fabFM-Kit/wiki/Modifications).
 
-|Shipping|Hardware Version |Supported Firmware  |Supported Enclosure |Modifications              |
-|--------|-----------------|--------------------|--------------------|---------------------------|
-| * |[v10](https://github.com/sparkfun/fabFM-Kit/tree/v10.11.10)              |v10                 |v10   | first commit              
-|       |          |v11                 |                 |v11 firmware: one click per station change, each click represents 0.2MHz change               |
+|Shipping|Link to Repo|Hardware Version|Supported Firmware|Supported Enclosure |Modifications|
+|---|------------|-----------------|--------------------|--------------------|---------------|
+| * |[v10.10.10](https://github.com/sparkfun/fabFM-Kit/tree/v10.10.10)|v10|v10|v10|              
+|   |[v10.11.10](https://github.com/sparkfun/fabFM-Kit/tree/v10.11.10)|v10|v11|v10|v11 firmware: one click per station change, each click represents 0.2MHz change|
