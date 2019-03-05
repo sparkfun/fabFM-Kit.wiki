@@ -28,5 +28,3 @@ The BOM or bill of materials is a list of all of the parts you should have.
 * 20 inches of stranded wire
 * 1 9V wall wart
 * 1 wooden enclosure
-
-If anything is missing, please contact techsupport@sparkfun.com.
